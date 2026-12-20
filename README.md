@@ -1,8 +1,9 @@
-<h2>Hi there 👋</h2>
-<p><em>Lead Software Engineer at the Data & Insights Division of Tyler Technologies</em> 💻</p>
+Lead Software Engineer in Seattle, working on AI systems at Tyler Technologies. I focus on services that connect models to internal systems, generative front-end, LLM evaluations, and the access and security controls around new features.
 
-- 🏠 <a href="https://www.jlchuang.com"> Portfolio Site</a>
-- 💬 <a href="https://blog.jlchuang.com"> Medium</a>
-- 👤 <a href="https://www.linkedin.com/in/jlchuang/"> Linkedin</a>
-- 📫 <a href="mailto:hello@jlchuang.com"> hello@jlchuang.com</a>
+I also write about software engineering: system design, technical leadership, and earlier lessons from front-end and React work.
+
+- 🏠 [Portfolio](https://www.jlchuang.com)
+- 💬 [Writing](https://blog.jlchuang.com)
+- 👤 [LinkedIn](https://www.linkedin.com/in/jlchuang/)
+- 📫 [Email](mailto:hello@jlchuang.com)
 - 😄 Pronouns: He/Him
